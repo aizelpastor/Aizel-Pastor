@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIRES Clothing Brand - About</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/styles/style.css">
+    <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+        }
+        .full-screen-section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-color: #dfd0b8;
+            padding: 40px 20px;
+        }
+        .action-buttons .btn {
+            margin: 5px;
+        }
+        .info-content .card {
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color:#7b1e1e;">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="home.html">
+            <img src="/assets/styles/aires-removebg-preview.png" alt="AIRES Logo" style="height:40px; margin-right:10px;">
+            <span class="text-white fw-bold">AIRES</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+                data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="btn btn-outline-light ms-2" href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Full Screen About Section -->
+<section class="full-screen-section">
+    <div class="container">
+        <h2 class="mb-4">About AIRES Clothing Brand</h2>
+        <p>Founded to inspire carefree, stylish, and adventurous fashion. 
+           AIRES combines quality, style, and sustainability to bring you unique apparel that expresses individuality.</p>
+
+        <!-- Buttons -->
+        <div class="action-buttons mt-4">
+            <button class="btn btn-dark" type="button" data-bs-toggle="collapse" data-bs-target="#orderingInfo">Ordering & Payments</button>
+            <button class="btn btn-dark" type="button" data-bs-toggle="collapse" data-bs-target="#shippingInfo">Shipping Methods</button>
+            <button class="btn btn-dark" type="button" data-bs-toggle="collapse" data-bs-target="#contactInfo">Contact Us</button>
+            <button class="btn btn-dark" type="button" data-bs-toggle="collapse" data-bs-target="#productsInfo">Our Products</button>
+        </div>
+
+        <!-- Collapsible Content -->
+        <div class="collapse" id="orderingInfo">
+            <div class="card card-body mt-3" style="text-align:left; line-height:1.6;">
+                <h5 class="mb-3">Ordering & Payments</h5>
+                <ol class="ps-3">
+                    <li class="mb-3">
+                        <strong>How do I place an order?</strong><br>
+                        Visit our site on the shop where you can see all the items there, add the item to your cart, and check-out.<br>
+                    </li>
+                    <li class="mb-3">
+                        <strong>Is there a limit to how many items I can purchase?</strong><br>
+                        Due to packing and shipping limitations and to avoid hoarding, we are imposing a limit: 1 item per order only.
+                    </li>
+                    <li class="mb-3">
+                        <strong>Will I receive a confirmation once my order has been processed?</strong><br>
+                        Yes, you will receive order updates via e-mail, including order confirmation.
+                    </li>
+                    <li class="mb-3">
+                        <strong>Can I still change/cancel my order once it's confirmed?</strong><br>
+                        Once your order is placed, the information is sent to our production team. We do not allow changes or cancellations to confirmed orders. All sales are final. Make sure your address and contact details are correct before placing your order.
+                    </li>
+                    <li class="mb-3">
+                        <strong>What payment methods are available?</strong><br>
+                        We accept COD, Debit/Credit cards, and GCash.
+                    </li>
+                    <li class="mb-3">
+                        <strong>Do you offer COD?</strong><br>
+                       Yes. We do accept payments via COD.
+                    <li class="mb-0">
+                        <strong>Who should I reach out to for payment issues?</strong><br>
+                       You can message us directly in contact form as we are ready to assist you. 
+                    </li>
+                </ol>
+            </div>
+        </div> 
+        <div class="collapse" id="shippingInfo">
+            <div class="card card-body mt-2">
+                <h5>Shipping Methods</h5>
+                <p>We offer nationwide shipping with tracking. Standard shipping takes 3-5 business days, while express delivery takes 1-2 days. Free shipping for orders above ₱3,000.</p>
+            </div>
+        </div>       
+            <div class="collapse" id="contactInfo">
+                <div class="card card-body mt-2">
+                    <h5>Contact Us</h5>
+                    <p>Email: <a href="mailto:aizelpastor@gmail.com">aizelpastor@gmail.com</a></p>
+                    <p>Phone: 09979737004</p>
+                    <p>Follow us on Facebook: @AIRES Clothing Brand</p>
+                    <hr>
+        <p>For other questions/concerns, drop us an email at <a href="mailto:www.aires.com">www.aires.com</a> and one of our team members will get back to you as soon as possible.</p>
+                </div>
+            </div>
+            <div class="collapse" id="productsInfo">
+                <div class="card card-body mt-3 p-4" style="background-color:#f5f0e5;">
+                    <h5 class="mb-3 text-center">Our Products</h5>
+                    <p class="text-center mb-3">Explore our collection of stylish and adventurous apparel including:</p>
+                    <ul class="list-group list-group-flush mx-auto" style="max-width:400px;">
+                        <li class="list-group-item py-2">Whimsical Tees</li>
+                        <li class="list-group-item py-2">Casual Hoodies</li>
+                        <li class="list-group-item py-2">Adventure Jackets</li>
+                        <li class="list-group-item py-2">Rebellion Caps</li>
+                        <li class="list-group-item py-2">Classic Polos</li>
+                        <li class="list-group-item py-2">Dresses</li>
+                    </ul>
+                </div>
+            </div>            
+        </div>
+    </div>
+</section>
+
+<footer style="background-color:#7b1e1e; color:#bbb; text-align:center; padding:20px;">
+    <p>© 2025 AIRES Clothing Brand | Banilad, Dumaguete City</p>
+    <p>Email: <a href="mailto:aizelpastor@gmail.com" class="text-white">aizelpastor@gmail.com</a> | 
+       Phone: 09979737004</p>
+    <p>Follow us: Facebook @AIRES Clothing Brand</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
